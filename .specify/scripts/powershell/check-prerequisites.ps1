@@ -16,11 +16,12 @@
 
 [CmdletBinding()]
 param(
-    [switch]$Json,
-    [switch]$RequireTasks,
-    [switch]$IncludeTasks,
-    [switch]$PathsOnly,
-    [switch]$Help
+  [switch]$Json,
+  [switch]$RequireTasks,
+  [switch]$IncludeTasks,
+  [switch]$PathsOnly,
+  [switch]$Help,
+  [string]$Path
 )
 
 $ErrorActionPreference = 'Stop'

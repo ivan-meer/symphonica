@@ -3,8 +3,9 @@
 
 [CmdletBinding()]
 param(
-    [switch]$Json,
-    [switch]$Help
+  [switch]$Json,
+  [switch]$Help,
+  [string]$Path = $null
 )
 
 $ErrorActionPreference = 'Stop'
